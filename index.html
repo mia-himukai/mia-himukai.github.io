@@ -78,7 +78,7 @@
             <h2 class="section-title">Next Stream</h2>
             <div class="stream-info">
                 <div class="schedule-wrapper">
-                    <p class="schedule-days">毎週 火・木・日</p>
+                    <p class="schedule-days">水曜以外</p>
                     <p class="schedule-time">22:00〜</p>
                 </div>
                 <p class="schedule-platform">YouTubeで配信中</p>
@@ -173,7 +173,7 @@
             </div>
         </section>
 
-        <!-- Video Section -->
+        <!-- Fan Art Section -->         <section class="fa-section glass-panel fade-in delay-1">             <h2 class="section-title">みあの宝物</h2>             <p class="fa-note">いただいたファンアートです。ありがとうございます！</p>             <div class="fa-slideshow">                 <button class="fa-nav fa-prev" aria-label="前のFA">‹</button>                 <figure class="fa-slide active"><img src="images/fa/fa-01-potsuri.jpg" alt="ぽつり様のファンアート"><figcaption>ぽつり 様</figcaption></figure>                 <figure class="fa-slide"><img src="images/fa/fa-02-hanamiya.jpg" alt="華見屋様のファンアート"><figcaption>華見屋 様</figcaption></figure>                 <figure class="fa-slide"><img src="images/fa/fa-03-touya-reo.png" alt="橙夜れお様のファンアート"><figcaption>橙夜れお 様</figcaption></figure>                 <figure class="fa-slide"><img src="images/fa/fa-04-minto.jpg" alt="みんと様のファンアート"><figcaption>みんと 様</figcaption></figure>                 <figure class="fa-slide"><img src="images/fa/fa-05-mozuko.jpg" alt="海ノ娘もずこ様のファンアート"><figcaption>海ノ娘もずこ 様</figcaption></figure>                 <figure class="fa-slide"><img src="images/fa/fa-06-otoneko-palmu.jpg" alt="音猫パルム様のファンアート"><figcaption>音猫パルム 様</figcaption></figure>                 <button class="fa-nav fa-next" aria-label="次のFA">›</button>             </div>             <div class="fa-dots"></div>         </section>         <script>         document.addEventListener('DOMContentLoaded', () => {             const slides = document.querySelectorAll('.fa-slide');             const dotsBox = document.querySelector('.fa-dots');             let current = 0, timer;             slides.forEach((_, i) => {                 const dot = document.createElement('button');                 dot.className = 'fa-dot' + (i === 0 ? ' active' : '');                 dot.setAttribute('aria-label', (i + 1) + '枚目のFA');                 dot.addEventListener('click', () => { show(i); restart(); });                 dotsBox.appendChild(dot);             });             const dots = dotsBox.querySelectorAll('.fa-dot');             function show(i) {                 current = (i + slides.length) % slides.length;                 slides.forEach((s, j) => s.classList.toggle('active', j === current));                 dots.forEach((d, j) => d.classList.toggle('active', j === current));             }             function restart() { clearInterval(timer); timer = setInterval(() => show(current + 1), 4000); }             document.querySelector('.fa-prev').addEventListener('click', () => { show(current - 1); restart(); });             document.querySelector('.fa-next').addEventListener('click', () => { show(current + 1); restart(); });             restart();         });         </script>          <!-- Video Section -->
       <section class="video-section glass-panel fade-in delay-2">
             <h2 class="section-title">ティザーＰＶ</h2>
             <div class="video-container">
